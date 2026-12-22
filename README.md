@@ -25,3 +25,10 @@ Dishes live in `DEFAULT_MENU` at the top of `assets/demo.js`. Add a photo by put
 - Payment uses Stripe **test mode** (card `4242 4242 4242 4242`). No real payments are possible.
 - `images/hungry-character.gif` was not in the uploaded project; add it to `images/` to show the sidebar animation.
 - Do not upload the Java source, `WEB-INF`, or the MySQL connector to the public repo.
+
+## Test a booking locally
+
+1. Run `python -m http.server 8000 --bind 127.0.0.1` from the project folder and open [the demo](http://127.0.0.1:8000/).
+2. Use fictional details, add a dish, choose a table and time, and complete the demo checkout. Never enter real payment details or a reused password.
+3. Compare the receipt with Your Bookings, then refresh the page to check that the booking persists in the same browser.
+4. For a clean test, start a fresh private browsing session.
